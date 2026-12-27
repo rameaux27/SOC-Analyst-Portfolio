@@ -1,0 +1,570 @@
+# Project 006: AI-Assisted Cybersecurity and Automated Threat Detection
+
+## Project Information
+
+| Category | Details |
+|---|---|
+| Analyst | Rameaux Asanji Che |
+| Project ID | SOC-006 |
+| Classification | Blue Team / AI Security Operations |
+| Location | Abu Dhabi, United Arab Emirates |
+| Environment | Kali Linux and Google Colab |
+| Difficulty | Intermediate to Advanced |
+| Framework | MITRE ATT&CK and PEAK |
+| Specialization | Artificial Intelligence and Machine Learning |
+| Status | Planned |
+
+## Project Overview
+
+This project explores the application of Artificial
+Intelligence (AI), Machine Learning (ML), and automation
+within modern Security Operations Centers (SOCs).
+
+The project focuses on automated security log analysis,
+anomaly detection, intelligent alert prioritization,
+threat hunting, and AI-assisted incident investigation.
+
+It combines traditional cybersecurity methodologies
+with modern data analytics and machine learning
+techniques to demonstrate practical capabilities
+relevant to SOC Analyst Tier 1, SOC Analyst Tier 2,
+Threat Hunter, and Security Automation positions.
+
+## Project Objectives
+
+- Apply artificial intelligence to cybersecurity operations.
+- Automate security log collection and analysis.
+- Identify anomalous network and endpoint behavior.
+- Develop machine learning models for threat detection.
+- Apply Model-Assisted Threat Hunting (M-ATH).
+- Automate indicator of compromise extraction.
+- Improve security alert prioritization.
+- Evaluate machine learning detection performance.
+- Identify and reduce potential false positives.
+- Apply AI-assisted threat intelligence analysis.
+- Develop automated security reporting.
+- Evaluate the limitations and risks of AI in cybersecurity.
+
+## Tools and Technologies
+
+| Tool | Purpose |
+|---|---|
+| Kali Linux | Cybersecurity laboratory |
+| Google Colab | Browser-based Python and ML environment |
+| Python | Security automation and data analysis |
+| Pandas | Security data processing |
+| NumPy | Numerical and statistical analysis |
+| Scikit-learn | Machine learning and anomaly detection |
+| Matplotlib | Security data visualization |
+| Seaborn | Statistical visualization |
+| Splunk | SIEM and security event correlation |
+| Wireshark | Network traffic analysis |
+| VirusTotal | Threat intelligence enrichment |
+| CyberChef | Security data transformation |
+| NVIDIA Morpheus | Optional advanced AI security exploration |
+| MITRE ATT&CK | Adversary technique classification |
+| GitHub | Source code and project documentation |
+
+## Project Architecture
+
+    Security Data Sources
+            |
+            v
+    Security Log Collection
+            |
+            v
+    Python Data Preprocessing
+            |
+            v
+    Feature Engineering
+            |
+            v
+    AI and Machine Learning Models
+            |
+            v
+    Anomaly and Threat Detection
+            |
+            v
+    Automated Alert Prioritization
+            |
+            v
+    Threat Intelligence Enrichment
+            |
+            v
+    Human Analyst Validation
+            |
+            v
+    MITRE ATT&CK Classification
+            |
+            v
+    Incident Response and Reporting
+
+## AI Cybersecurity Use Cases
+
+| Use Case ID | Application |
+|---|---|
+| AI-001 | Suspicious authentication detection |
+| AI-002 | Network traffic anomaly detection |
+| AI-003 | Automated security log classification |
+| AI-004 | Phishing email classification |
+| AI-005 | Security alert prioritization |
+| AI-006 | Automated IOC extraction |
+| AI-007 | Unusual user behavior detection |
+| AI-008 | AI-assisted threat hunting |
+| AI-009 | Vulnerability risk prioritization |
+| AI-010 | Automated incident report generation |
+
+## Primary Investigation Scenario
+
+### Investigation ID: AI-SOC-001
+
+A simulated enterprise Security Operations Center
+receives a large volume of authentication and
+network security events.
+
+Traditional monitoring generates numerous alerts,
+making it difficult for analysts to identify unusual
+behavior and prioritize potentially significant threats.
+
+The objective is to develop a machine learning model
+that identifies abnormal security events and supports
+human analysts during threat investigation.
+
+### Investigation Hypothesis
+
+Machine learning and statistical anomaly detection
+can help identify unusual authentication and network
+activity that may not be detected by traditional
+static security rules.
+
+The hypothesis will be evaluated using controlled
+datasets and documented performance metrics.
+
+## Security Data Sources
+
+| Data Source | Investigation Purpose |
+|---|---|
+| Authentication Logs | Identify suspicious login behavior |
+| Firewall Logs | Analyze network connections |
+| DNS Logs | Identify unusual domain requests |
+| Network Traffic | Detect abnormal communication patterns |
+| Endpoint Logs | Identify suspicious system activity |
+| IDS Alerts | Investigate potential intrusions |
+| SIEM Events | Correlate security activities |
+| Public Security Datasets | Train and evaluate ML models |
+
+## Proposed Training Datasets
+
+- Synthetic SOC authentication logs.
+- CIC-IDS2017 intrusion detection dataset.
+- UNSW-NB15 network security dataset.
+- NSL-KDD intrusion detection dataset.
+- Authorized and sanitized laboratory logs.
+
+Dataset selection will depend on availability,
+licensing, computing resources, and project objectives.
+
+## Machine Learning Techniques
+
+| Algorithm | Cybersecurity Application |
+|---|---|
+| Isolation Forest | Unsupervised anomaly detection |
+| Random Forest | Security event classification |
+| Logistic Regression | Binary threat classification |
+| K-Means Clustering | Group similar security events |
+| Decision Tree | Interpretable security classification |
+| Local Outlier Factor | Detect unusual observations |
+
+The primary model will be Isolation Forest because
+it supports anomaly detection without requiring
+fully labeled training data.
+
+Additional algorithms may be evaluated when suitable
+labeled datasets are available.
+
+## Model-Assisted Threat Hunting
+
+This project incorporates Model-Assisted Threat
+Hunting (M-ATH) to support proactive identification
+of suspicious security behavior.
+
+### PEAK Threat Hunting Framework
+
+| Phase | AI-Assisted Application |
+|---|---|
+| Prepare | Define hypotheses, datasets and features |
+| Execute | Apply models and investigate anomalies |
+| Act | Validate findings and improve detection controls |
+
+Machine learning results will support analyst
+decision-making rather than replace human judgment.
+
+## Project Methodology
+
+### Phase 1: Laboratory Preparation
+
+- Configure the cybersecurity laboratory.
+- Prepare Google Colab or a local Python environment.
+- Identify approved security datasets.
+- Install required Python libraries.
+- Define investigation objectives.
+- Establish data privacy requirements.
+- Document laboratory limitations.
+
+### Phase 2: Security Data Collection
+
+- Collect authorized authentication logs.
+- Collect relevant network security events.
+- Obtain approved public security datasets.
+- Identify relevant data fields.
+- Document dataset sources.
+- Validate data completeness.
+
+### Phase 3: Data Preprocessing
+
+- Import security datasets using Pandas.
+- Identify missing values.
+- Remove inappropriate duplicate records.
+- Standardize timestamp formats.
+- Convert categorical variables where necessary.
+- Identify inconsistent data entries.
+- Normalize numerical features when required.
+- Separate training and evaluation datasets.
+- Prevent data leakage during model development.
+
+### Phase 4: Exploratory Data Analysis
+
+- Analyze authentication event frequencies.
+- Identify common network communication patterns.
+- Investigate event distributions.
+- Identify unusual security event concentrations.
+- Calculate statistical measures.
+- Visualize security event trends.
+- Establish normal activity baselines.
+
+### Phase 5: Feature Engineering
+
+Potential security features include:
+
+- Failed authentication count.
+- Successful authentication count.
+- Login attempts per time interval.
+- Number of unique source IP addresses.
+- Number of unique destination ports.
+- Network connection duration.
+- Bytes transmitted and received.
+- Packet frequency.
+- DNS query frequency.
+- Time between security events.
+
+Feature selection will be based on available
+data and the investigation hypothesis.
+
+### Phase 6: Statistical Anomaly Detection
+
+Apply statistical techniques to identify
+unusual security behavior.
+
+| Technique | Purpose |
+|---|---|
+| Mean | Calculate average event activity |
+| Standard Deviation | Measure activity variability |
+| Z-Score | Identify unusual numerical observations |
+| Interquartile Range | Identify potential outliers |
+| Percentiles | Establish activity thresholds |
+| Cardinality | Count distinct security indicators |
+
+Statistical anomalies will be investigated before
+being classified as potential security threats.
+
+### Phase 7: Machine Learning Development
+
+- Select an appropriate machine learning algorithm.
+- Prepare training and evaluation datasets.
+- Train the selected anomaly detection model.
+- Generate anomaly scores.
+- Identify potentially suspicious security events.
+- Compare model outputs with baseline rules.
+- Evaluate model performance.
+- Document model configuration and limitations.
+
+### Phase 8: Automated Threat Detection
+
+Develop Python-based workflows to:
+
+- Process security event logs.
+- Identify abnormal authentication activity.
+- Detect unusual network behavior.
+- Extract relevant security indicators.
+- Generate structured security alerts.
+- Prioritize events for analyst investigation.
+- Export findings into CSV or JSON reports.
+
+### Phase 9: Threat Intelligence Enrichment
+
+- Extract relevant indicators of compromise.
+- Investigate suspicious IP addresses and domains.
+- Review available file hash reputation.
+- Correlate indicators with approved intelligence sources.
+- Evaluate intelligence reliability.
+- Document investigation confidence.
+
+Confidential logs, credentials, and private indicators
+must not be submitted to unauthorized AI services
+or public threat intelligence platforms.
+
+### Phase 10: AI-Assisted Alert Prioritization
+
+| Priority | Investigation Criteria |
+|---|---|
+| Critical | Validated threat with significant potential impact |
+| High | Strong evidence of suspicious behavior |
+| Medium | Anomalous behavior requiring investigation |
+| Low | Limited evidence or low potential impact |
+| Informational | Expected or benign activity |
+
+Anomaly scores alone will not determine incident
+severity. Asset criticality, supporting evidence,
+business impact, and analyst validation are required.
+
+### Phase 11: Model Evaluation
+
+Evaluate model performance using appropriate metrics.
+
+| Metric | Purpose |
+|---|---|
+| Accuracy | Overall classification performance |
+| Precision | Proportion of predicted threats that are correct |
+| Recall | Proportion of actual threats detected |
+| F1-Score | Balance between precision and recall |
+| False Positive Rate | Measure incorrect threat alerts |
+| False Negative Rate | Measure missed threats |
+| ROC-AUC | Evaluate discrimination performance |
+| Processing Time | Measure detection efficiency |
+
+Classification metrics require reliable ground-truth
+labels. Unlabeled datasets will be evaluated through
+controlled test cases and manual analyst validation.
+
+Actual performance values will be recorded after
+practical testing.
+
+## Confusion Matrix
+
+| Actual / Predicted | Threat | Normal |
+|---|---|---|
+| Threat | True Positive | False Negative |
+| Normal | False Positive | True Negative |
+
+The confusion matrix will help evaluate detection
+performance and identify opportunities to improve
+the machine learning model.
+
+## MITRE ATT&CK Mapping
+
+| Technique ID | Technique |
+|---|---|
+| T1110 | Brute Force |
+| T1078 | Valid Accounts |
+| T1046 | Network Service Discovery |
+| T1059 | Command and Scripting Interpreter |
+| T1071 | Application Layer Protocol |
+| T1566 | Phishing |
+| T1041 | Exfiltration Over C2 Channel |
+
+These techniques represent potential investigation
+use cases. Final classifications must be supported
+by validated security evidence.
+
+## AI-Assisted SOC Automation
+
+Potential automation workflows include:
+
+- Automated security log processing.
+- Automated IOC extraction.
+- Security event deduplication.
+- Anomaly detection and scoring.
+- Security alert categorization.
+- Threat intelligence enrichment.
+- Automated dashboard generation.
+- Incident timeline preparation.
+- Draft incident investigation summaries.
+- Security metrics reporting.
+
+All significant incident response decisions
+require appropriate human authorization.
+
+## Responsible AI and Cybersecurity
+
+This project will address the following AI risks:
+
+- False positive security alerts.
+- False negative threat predictions.
+- Training data bias.
+- Data leakage.
+- Model drift.
+- Adversarial manipulation of model inputs.
+- AI-generated misinformation.
+- Prompt injection risks.
+- Confidential information exposure.
+- Excessive reliance on automated decisions.
+
+AI-generated findings must be independently
+validated before being used for security decisions.
+
+## Security Dashboard
+
+The proposed dashboard will display:
+
+- Total security events analyzed.
+- Normal and anomalous event counts.
+- Suspicious authentication activity.
+- Network traffic distributions.
+- High-priority security alerts.
+- Threat intelligence findings.
+- Model detection performance.
+- False positive and false negative rates.
+- MITRE ATT&CK technique distribution.
+- Security event trends over time.
+
+## Project Performance Register
+
+| Metric | Result |
+|---|---|
+| Security Events Processed | Pending |
+| Anomalies Identified | Pending |
+| Confirmed Threats | Pending |
+| False Positives | Pending |
+| False Negatives | Pending |
+| Model Accuracy | Pending |
+| Model Precision | Pending |
+| Model Recall | Pending |
+| F1-Score | Pending |
+| Processing Time | Pending |
+
+All performance results will be based on actual
+laboratory testing and documented evidence.
+
+## Expected Deliverables
+
+- AI cybersecurity laboratory documentation.
+- Security dataset documentation.
+- Python security automation scripts.
+- Google Colab notebooks.
+- Exploratory data analysis report.
+- Security event visualizations.
+- Machine learning anomaly detection model.
+- Model evaluation report.
+- Automated security alert register.
+- Threat intelligence investigation report.
+- MITRE ATT&CK technique mapping.
+- AI-assisted threat hunting report.
+- Security monitoring dashboard.
+- Incident response recommendations.
+- Professional AI cybersecurity project report.
+
+## Project Directory Structure
+
+    Project-006-AI-Cybersecurity/
+    |-- README.md
+    |-- datasets/
+    |-- notebooks/
+    |-- python-scripts/
+    |-- machine-learning-models/
+    |-- data-preprocessing/
+    |-- feature-engineering/
+    |-- anomaly-detection/
+    |-- threat-intelligence/
+    |-- detection-rules/
+    |-- dashboards/
+    |-- model-evaluation/
+    |-- screenshots/
+    |-- evidence/
+    |-- reports/
+
+## Skills Demonstrated
+
+- Artificial Intelligence in Cybersecurity
+- Machine Learning for Threat Detection
+- Python Security Automation
+- Security Data Analytics
+- Statistical Anomaly Detection
+- Model-Assisted Threat Hunting
+- PEAK Threat Hunting Framework
+- Security Log Analysis
+- SIEM Event Correlation
+- Automated Alert Prioritization
+- Threat Intelligence Analysis
+- Detection Engineering
+- Machine Learning Model Evaluation
+- Security Dashboard Development
+- MITRE ATT&CK Classification
+- Incident Response
+- Responsible AI Governance
+- Technical Documentation
+
+## Investigation Findings
+
+Status: Pending practical laboratory investigation.
+
+Machine learning results, Python scripts, security
+dashboards, investigation findings, screenshots,
+and supporting evidence will be added as the
+project progresses.
+
+No model performance results are claimed before
+practical testing and validation.
+
+## References
+
+- [Google Colab](https://colab.research.google.com/)
+- [Python](https://www.python.org/)
+- [Pandas](https://pandas.pydata.org/)
+- [Scikit-learn](https://scikit-learn.org/)
+- [NumPy](https://numpy.org/)
+- [Matplotlib](https://matplotlib.org/)
+- [NVIDIA Morpheus](https://github.com/nv-morpheus/Morpheus)
+- [MITRE ATT&CK](https://attack.mitre.org/)
+- [MITRE ATLAS](https://atlas.mitre.org/)
+- [Splunk](https://www.splunk.com/)
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+- [CIC Cybersecurity Datasets](https://www.unb.ca/cic/datasets/)
+
+## Conclusion
+
+This project is designed to demonstrate the integration
+of artificial intelligence, machine learning, security
+automation, and traditional cybersecurity operations.
+
+It emphasizes the use of intelligent detection systems
+to support human analysts, improve threat visibility,
+prioritize security investigations, and strengthen
+organizational security operations.
+
+The project develops practical capabilities relevant
+to modern Security Operations Centers, SOC Analyst
+Tier 1 and Tier 2 positions, AI Security Analyst roles,
+and Security Automation Engineering.
+
+## Professional Profile
+
+Analyst: Rameaux Asanji Che
+
+SOC Analyst | AI Cybersecurity | Threat Hunting |
+Incident Response | Security Automation |
+Machine Learning | Blue Team
+
+[LinkedIn Profile](https://www.linkedin.com/in/rameaux-asanji-224ab5128)
+
+## Disclaimer
+
+All activities are conducted using authorized,
+synthetic, sanitized, or approved public datasets
+within controlled laboratory environments.
+
+Artificial intelligence and machine learning are
+used exclusively for defensive cybersecurity,
+educational purposes, and professional development.
+
+No unauthorized systems are accessed, and no
+confidential organizational information is published.
